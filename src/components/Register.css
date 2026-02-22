@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body, #root {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    position: relative;
+    overflow: hidden;
+    background: #3E435F;
+    background: linear-gradient(180deg, rgba(62, 67, 95, 1) 0%, rgba(143, 140, 158, 1) 50%, rgba(254, 254, 254, 1) 100%);
+}
+
+#root {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.3);
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+.register-form {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 50px 40px;
+    width: 350px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.register-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+
+
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 50px 12px 12px; 
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    outline: none;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+
+.input-box input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.input-box i {
+    position: absolute;
+    right: 15px;
+    top: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    pointer-events: none;
+    z-index: 10;
+    
+}
+.error-message {
+    color: rgba(255, 100, 100, 0.8);
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+    animation: fadeIn 0.3s ease;
+    width: 100%;
+}
+
+.input-box input.error {
+    background: rgba(255, 100, 100, 0.3) !important;
+    border: 1px solid rgba(255, 100, 100, 0.6) !important;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.input-box input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.input-box input::placeholder:focus {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.input-box [type="checkbox"] {
+    position: relative;
+
+}
+
+.label {
+    align-items: left;
+}
+
+
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.checkbox input[type="checkbox"] {
+   width: auto;
+   padding: 0;
+   min-height: 18px;
+   min-width: 18px;
+   cursor: pointer; 
+}
+
+.checkbox label {
+    margin-left: 10px;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+
+.register-btn {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register-btn .btn-submit {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    position: relative;
+    transition: all 0.3s ease;
+    opacity: 0.9;
+    padding: 12px 24px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.25);
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    letter-spacing: 0.5px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.register-btn .btn-submit:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.45);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
+}
+
+.register-btn .btn-submit:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.register-btn .btn-submit::after {
+    content: "";
+    position: absolute;
+    bottom: 8px;
+    left: 24px;
+    right: 24px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.8);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.register-btn .btn-submit:hover::after {
+    transform: scaleX(1);
+}
+
+
+.clear-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 100, 100, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.clear-btn:hover {
+    background: rgba(255, 100, 100, 0.4);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 100, 100, 0.3);
+}
+
+.clear-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
